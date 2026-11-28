@@ -6,15 +6,23 @@
     {
       "name": "LiLite",
       "bundleIdentifier": "com.liuliuya.PiliNative",
-      "version": "1.0.46",
-      "versionDate": "2026-11-28T08:09:25Z",
-      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.46/LiLite-1.0.46-unsigned.ipa",
-      "size": 28933293,
+      "version": "1.0.47",
+      "versionDate": "2026-11-28T13:28:53Z",
+      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.47/LiLite-1.0.47-unsigned.ipa",
+      "size": 28875149,
       "category": "other",
-      "versionDescription": "**设置**",
-      "changelog": "**设置**",
+      "versionDescription": "**弹窗与动画**",
+      "changelog": "**弹窗与动画**",
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "1.0.47",
+          "date": "2026-11-28",
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.47/LiLite-1.0.47-unsigned.ipa",
+          "size": 28875149,
+          "minOSVersion": "17.0",
+          "localizedDescription": "**弹窗与动画**"
+        },
         {
           "version": "1.0.46",
           "date": "2026-11-28",
@@ -166,14 +174,6 @@
           "size": 116328788,
           "minOSVersion": "17.0",
           "localizedDescription": "- 竖屏播放器换成官方布局：底部一行播放、进度条、时间、全屏；顶部听视频、投屏、更多；倍速、字幕、画质、小窗移到「更多」\n- 播放控件显示和隐藏的动画与官方一致，返回、主页按钮跟着一起动，不再闪现错位\n- 视频简介区照官方：「点我发弹幕」和弹幕开关合在一起，UP 主下显示粉丝数和视频数，操作栏为点赞、不喜欢、投币、收藏、分享（缓存和稍后再看在分享菜单里）\n- 投币、全屏、投屏、弹幕开关、返回换成官方样式的图标\n- 全屏清屏时暂停键原地变成锁定键；亮度、音量、快进提示改为透明玻璃样式\n- 进出全屏不再卡顿，展开简介后播放更流畅\n- 从二级页面返回时底栏随页面滑入，不再先消失再突然出现\n- 修复登录时安全验证白屏\n- 首页推荐改用官方客户端的请求；推荐账号未完成移动端授权时会提示"
-        },
-        {
-          "version": "1.0.20",
-          "date": "2026-11-20",
-          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.20/LiLite-1.0.20-unsigned.ipa",
-          "size": 115726180,
-          "minOSVersion": "17.0",
-          "localizedDescription": "- 修复 iOS 17/18 上播放器点不动的问题（画面、控件按钮都没反应）\n- 看视频时不再自动息屏，暂停或离开播放页后恢复自动锁屏\n- 播放器手势和控件显隐与官方客户端一致：双击画面播放/暂停；播放中 3 秒后隐藏控件，暂停时保留；拖完进度条或横滑快进后收起控件；横滑快进的幅度随视频时长调整；亮度、音量滑动更跟手\n- 返回和主页按钮随播放控件一起隐藏\n- 全屏播放器：画面上下撑满，控件对齐画面左右边缘，修正图标高低不齐；新的快进提示，暂停时画面中央显示播放按钮"
         }
       ],
       "developerName": "liuliuya2333",
