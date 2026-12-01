@@ -6,15 +6,23 @@
     {
       "name": "Breeze",
       "bundleIdentifier": "com.breeze.app",
-      "version": "0.1.0",
-      "versionDate": "2026-12-01T10:53:49Z",
-      "downloadURL": "https://github.com/john5du/breeze/releases/download/v0.1.0/Breeze-0.1.0-unsigned.ipa",
-      "size": 313144,
+      "version": "0.1.1",
+      "versionDate": "2026-12-01T13:22:34Z",
+      "downloadURL": "https://github.com/john5du/breeze/releases/download/v0.1.1/Breeze-0.1.1-unsigned.ipa",
+      "size": 357221,
       "category": "utilities",
-      "versionDescription": "- chore: add manual unsigned ipa release workflow\n- docs: add project readme\n- feat: add lan-only ios air conditioner app",
-      "changelog": "- chore: add manual unsigned ipa release workflow\n- docs: add project readme\n- feat: add lan-only ios air conditioner app",
+      "versionDescription": "- feat(app): reorder devices from the list\n- fix(app): restore device connectivity after wake\n- feat(app): show live power, ambient, mode, and temperature in device list\n- feat(app): remove temperature step and debounce hint\n- fix(app): clarify colon-free mac format in validation hint",
+      "changelog": "- feat(app): reorder devices from the list\n- fix(app): restore device connectivity after wake\n- feat(app): show live power, ambient, mode, and temperature in device list\n- feat(app): remove temperature step and debounce hint\n- fix(app): clarify colon-free mac format in validation hint",
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "0.1.1",
+          "date": "2026-12-01",
+          "downloadURL": "https://github.com/john5du/breeze/releases/download/v0.1.1/Breeze-0.1.1-unsigned.ipa",
+          "size": 357221,
+          "minOSVersion": "17.0",
+          "localizedDescription": "- feat(app): reorder devices from the list\n- fix(app): restore device connectivity after wake\n- feat(app): show live power, ambient, mode, and temperature in device list\n- feat(app): remove temperature step and debounce hint\n- fix(app): clarify colon-free mac format in validation hint"
+        },
         {
           "version": "0.1.0",
           "date": "2026-12-01",
