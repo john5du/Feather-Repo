@@ -43,6 +43,13 @@ repositories:
     ipa_filename_pattern: "*.ipa"
     min_os_version: "17.0"
 
+  - name: Breeze
+    owner: john5du
+    repo: breeze
+    json_file: app/breeze.json
+    ipa_filename_pattern: "*.ipa"
+    min_os_version: "17.0"
+
 paths:
   app_dir: app
   all_json: all.json

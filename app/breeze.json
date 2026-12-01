@@ -1,0 +1,48 @@
+{
+  "identifier": "com.breeze.app",
+  "name": "Breeze",
+  "sourceURL": "https://github.com/john5du/breeze",
+  "apps": [
+    {
+      "name": "Breeze",
+      "bundleIdentifier": "com.breeze.app",
+      "version": "0.1.0",
+      "versionDate": "2026-12-01T10:53:49Z",
+      "downloadURL": "https://github.com/john5du/breeze/releases/download/v0.1.0/Breeze-0.1.0-unsigned.ipa",
+      "size": 313144,
+      "category": "utilities",
+      "versionDescription": "- chore: add manual unsigned ipa release workflow\n- docs: add project readme\n- feat: add lan-only ios air conditioner app",
+      "changelog": "- chore: add manual unsigned ipa release workflow\n- docs: add project readme\n- feat: add lan-only ios air conditioner app",
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "date": "2026-12-01",
+          "downloadURL": "https://github.com/john5du/breeze/releases/download/v0.1.0/Breeze-0.1.0-unsigned.ipa",
+          "size": 313144,
+          "minOSVersion": "17.0",
+          "localizedDescription": "- chore: add manual unsigned ipa release workflow\n- docs: add project readme\n- feat: add lan-only ios air conditioner app"
+        }
+      ],
+      "developerName": "john5du",
+      "subtitle": "局域网直连的原生 iOS 空调应用。",
+      "localizedDescription": "手机和 Broadlink 空调在同一局域网内，用 UDP 直接控制，不经过云，也不经过 MQTT。可手动添加设备，并控制开关、温度、模式、风速、扫风和屏显。",
+      "iconURL": "https://raw.githubusercontent.com/john5du/breeze/main/BreezeApp/Assets.xcassets/AppIcon.appiconset/image.jpeg",
+      "tintColor": "#0077F4",
+      "screenshotURLs": [],
+      "contact": {
+        "web": "https://github.com/john5du/breeze"
+      },
+      "information": [],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Breeze 需要访问本地网络，以通过局域网 UDP 直接连接并控制您的空调设备。"
+        }
+      },
+      "beta": false
+    }
+  ],
+  "news": [],
+  "userInfo": {}
+}

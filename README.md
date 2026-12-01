@@ -13,6 +13,7 @@
 | 应用 | 简介 | 仓库 |
 | --- | --- | --- |
 | [Asspp](https://github.com/Lakr233/Asspp) | 多账号、多地区 App Store 管理神器。 | https://github.com/Lakr233/Asspp |
+| [Breeze](https://github.com/john5du/breeze) | 局域网直连的原生 iOS 空调应用。 | https://github.com/john5du/breeze |
 | [Conduit](https://github.com/cogwheel0/conduit) | Native mobile client for OpenWebUI. | https://github.com/cogwheel0/conduit |
 | [Harbour](https://github.com/rrroyal/Harbour) | Docker/Portainer management app for iOS, iPadOS and macOS. | https://github.com/rrroyal/Harbour |
 | [LiLite](https://github.com/liuliuya2333/LiLite) | 轻盈顺滑的原生 iOS 哔哩哔哩客户端。 | https://github.com/liuliuya2333/LiLite |
