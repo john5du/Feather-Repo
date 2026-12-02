@@ -6,15 +6,23 @@
     {
       "name": "Breeze",
       "bundleIdentifier": "com.breeze.app",
-      "version": "0.1.1",
-      "versionDate": "2026-12-01T13:22:34Z",
-      "downloadURL": "https://github.com/john5du/breeze/releases/download/v0.1.1/Breeze-0.1.1-unsigned.ipa",
-      "size": 357221,
+      "version": "0.1.2",
+      "versionDate": "2026-12-02T02:11:57Z",
+      "downloadURL": "https://github.com/john5du/breeze/releases/download/v0.1.2/Breeze-0.1.2-unsigned.ipa",
+      "size": 384449,
       "category": "utilities",
-      "versionDescription": "- feat(app): reorder devices from the list\n- fix(app): restore device connectivity after wake\n- feat(app): show live power, ambient, mode, and temperature in device list\n- feat(app): remove temperature step and debounce hint\n- fix(app): clarify colon-free mac format in validation hint",
-      "changelog": "- feat(app): reorder devices from the list\n- fix(app): restore device connectivity after wake\n- feat(app): show live power, ambient, mode, and temperature in device list\n- feat(app): remove temperature step and debounce hint\n- fix(app): clarify colon-free mac format in validation hint",
+      "versionDescription": "- feat(app): add delayed shutdown controls",
+      "changelog": "- feat(app): add delayed shutdown controls",
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "0.1.2",
+          "date": "2026-12-02",
+          "downloadURL": "https://github.com/john5du/breeze/releases/download/v0.1.2/Breeze-0.1.2-unsigned.ipa",
+          "size": 384449,
+          "minOSVersion": "17.0",
+          "localizedDescription": "- feat(app): add delayed shutdown controls"
+        },
         {
           "version": "0.1.1",
           "date": "2026-12-01",
