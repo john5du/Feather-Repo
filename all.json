@@ -389,15 +389,23 @@
     {
       "name": "LiLite",
       "bundleIdentifier": "com.liuliuya.PiliNative",
-      "version": "1.0.58",
-      "versionDate": "2026-12-03T05:41:06Z",
-      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.58/LiLite-1.0.58-unsigned.ipa",
-      "size": 35253874,
+      "version": "1.0.59",
+      "versionDate": "2026-12-03T18:09:05Z",
+      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.59/LiLite-1.0.59-unsigned.ipa",
+      "size": 35289116,
       "category": "other",
       "versionDescription": "### 评论",
       "changelog": "### 评论",
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "1.0.59",
+          "date": "2026-12-03",
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.59/LiLite-1.0.59-unsigned.ipa",
+          "size": 35289116,
+          "minOSVersion": "17.0",
+          "localizedDescription": "### 评论"
+        },
         {
           "version": "1.0.58",
           "date": "2026-12-03",
@@ -549,14 +557,6 @@
           "size": 25264337,
           "minOSVersion": "17.0",
           "localizedDescription": "**播放**\n- 开启自动画中画后，播放中切到后台小窗不再直接消失：默认内核不再因为切后台那一瞬间的状态把画面关掉，留给系统接管小窗的时间也更长；AVPlayer 内核切后台时不再先暂停\n- 竖屏全屏播放时，顶部弹幕从灵动岛下方开始排，不再被灵动岛挡住\n\n**动态**\n- 在动态页点头像栏筛选某个 UP 主时，动态时间不再一直停在「刚刚」：一天内的时间每次显示时按发布时间现算，和进入 UP 主空间看到的一致；转发里原动态的时间同样处理"
-        },
-        {
-          "version": "1.0.28",
-          "date": "2026-11-23",
-          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.28/LiLite-1.0.28-unsigned.ipa",
-          "size": 25265432,
-          "minOSVersion": "17.0",
-          "localizedDescription": "**播放**\n- 暂停视频后往下翻评论，播放器不再立刻收起，再滑动时才收起，和官方客户端一致\n- 播放器上下滑动调音量改为真正调节系统音量\n\n**动画与返回**\n- 首页左上角头像点开「我的」、动态里点作者头像进空间，都有头像一镜到底的过渡；空间还在加载时头像先落在原位等待\n- 右划返回一次到位，打开动画还没结束时也能直接划回去\n- iPhone 多个页面返回时底栏模糊不再闪一下\n- iPad 视频页、动态页返回时不再闪一下，顶栏显隐带动画\n\n**评论区**\n- 按官方尺寸重排：头像、昵称、正文、操作栏、回复预览和表头都缩小到合适比例\n\n**UP 主空间**\n- 头像落在横幅下方，位置与官方一致\n- 往上滑后标题栏背景随滑动渐显，不再丢失模糊\n- 切换「主页 / 动态 / 投稿」等栏目时保持滑动位置，不再回到顶部\n- 追番改为三列海报，显示更新进度\n- 粉丝、关注、获赞与关注按钮的尺寸收紧，不再挤在一起\n\n**iPhone Duo / iPad 横屏**\n- 视频页右侧的 UP 主面板重新排版：头像、昵称、等级与关注按钮在同一行，统计数字不再带箭头，「载入前面的投稿」改为居中小字\n\n**其他**\n- 手动检查更新时，没有新版本会提示「已是最新版本」\n- 关于页的致谢只保留两个频道"
         }
       ],
       "developerName": "liuliuya2333",
