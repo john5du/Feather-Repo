@@ -6,15 +6,23 @@
     {
       "name": "LiLite",
       "bundleIdentifier": "com.liuliuya.PiliNative",
-      "version": "1.0.60",
-      "versionDate": "2026-12-04T01:13:54Z",
-      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.60/LiLite-1.0.60-unsigned.ipa",
-      "size": 35311561,
+      "version": "1.0.61",
+      "versionDate": "2026-12-04T18:25:32Z",
+      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.61/LiLite-1.0.61-unsigned.ipa",
+      "size": 35316205,
       "category": "other",
-      "versionDescription": "### 竖屏视频",
-      "changelog": "### 竖屏视频",
+      "versionDescription": "### 界面",
+      "changelog": "### 界面",
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "1.0.61",
+          "date": "2026-12-04",
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.61/LiLite-1.0.61-unsigned.ipa",
+          "size": 35316205,
+          "minOSVersion": "17.0",
+          "localizedDescription": "### 界面"
+        },
         {
           "version": "1.0.60",
           "date": "2026-12-04",
@@ -166,14 +174,6 @@
           "size": 25282176,
           "minOSVersion": "17.0",
           "localizedDescription": "**首页**\n- 旋转屏幕后，首页边缘不再露出旁边频道的一窄条：不在屏幕上的频道（如直播）会按新的宽度重新排列，不再沿用旋转前的列宽溢出到当前频道下面"
-        },
-        {
-          "version": "1.0.30",
-          "date": "2026-11-23",
-          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.30/LiLite-1.0.30-unsigned.ipa",
-          "size": 25283675,
-          "minOSVersion": "17.0",
-          "localizedDescription": "**视频页**\n- 竖屏视频像官方一样可以收缩：播放中上推简介或评论，播放器跟着手指从高画面缩到 16:9，往回拉到顶部再展开；暂停后继续上推才会折进「继续播放」栏\n- iPad 和 Duo 横屏时，右侧评论栏按官方 iPad 的比例加宽（播放区约占 63%），评论更好读\n- Duo 内屏竖屏时，简介（含推荐视频）和评论不再并排挤成两窄列，改为上方播放器、下方标签页\n\n**iPhone Duo**\n- 横屏搜索结果、排行榜等列表在折痕两侧各排一列，标题不再挤得只剩几个字；从横屏转到竖屏后列表正常切回单列\n- 横屏时首页和动态的顶栏离屏幕上沿留出空隙，不再贴边\n\n**动态**\n- 动态详情和图文页可以整页右滑返回，和视频页一致\n\n**流畅度**\n- 动态、评论、搜索、番剧、直播等列表滑动更顺：卡片上的弹窗改为用到时才创建，几处一次性全部创建的列表改为滑到才创建，首页封面在滑动中不再做淡入\n- 「我的评论」、直播弹幕列表、全屏选集、缓存选集等页面减少了滑动时的重复计算"
         }
       ],
       "developerName": "liuliuya2333",
