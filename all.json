@@ -389,15 +389,23 @@
     {
       "name": "LiLite",
       "bundleIdentifier": "com.liuliuya.PiliNative",
-      "version": "1.0.63",
-      "versionDate": "2026-12-05T11:58:51Z",
-      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.63/LiLite-1.0.63-unsigned.ipa",
-      "size": 35833118,
+      "version": "1.0.66",
+      "versionDate": "2026-12-06T15:00:56Z",
+      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.66/LiLite-1.0.66-unsigned.ipa",
+      "size": 35999434,
       "category": "other",
       "versionDescription": "### 新功能",
       "changelog": "### 新功能",
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "1.0.66",
+          "date": "2026-12-06",
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.66/LiLite-1.0.66-unsigned.ipa",
+          "size": 35999434,
+          "minOSVersion": "17.0",
+          "localizedDescription": "### 新功能"
+        },
         {
           "version": "1.0.63",
           "date": "2026-12-05",
@@ -549,14 +557,6 @@
           "size": 25319955,
           "minOSVersion": "17.0",
           "localizedDescription": "**灵动岛**\n- 在视频页正常播放时不再出现在灵动岛上\n- 开启「进入后台时继续播放」后，回到桌面或锁屏时视频会出现在灵动岛，回到 App 后自动收起\n- 关闭后台播放时，进入后台视频暂停，不会出现在灵动岛\n- 听视频始终显示在灵动岛，和音乐 App 一样\n- 锁屏和控制中心的播放控件不受影响"
-        },
-        {
-          "version": "1.0.32",
-          "date": "2026-11-23",
-          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.32/LiLite-1.0.32-unsigned.ipa",
-          "size": 25285931,
-          "minOSVersion": "17.0",
-          "localizedDescription": "**后台播放与锁屏**\n- 默认播放内核（MPV）播放时，锁屏和控制中心会显示播放卡片，播放、暂停、拖动进度可以控制当前视频：播放时不再与其他 App 混音，系统因此能把 LiLite 识别为正在播放的 App\n- 开启「进入后台时继续播放」后，iOS 27 上切到后台或锁屏不再被误当作中断而暂停\n- 进入视频页时视频已经在播放（例如从小窗或连播回来），也会接管锁屏和控制中心的控件"
         }
       ],
       "developerName": "liuliuya2333",
