@@ -6,15 +6,23 @@
     {
       "name": "Breeze",
       "bundleIdentifier": "com.breeze.app",
-      "version": "0.1.2",
-      "versionDate": "2026-12-02T02:11:57Z",
-      "downloadURL": "https://github.com/john5du/breeze/releases/download/v0.1.2/Breeze-0.1.2-unsigned.ipa",
-      "size": 384449,
+      "version": "0.2.0",
+      "versionDate": "2026-12-12T11:20:36Z",
+      "downloadURL": "https://github.com/john5du/breeze/releases/download/v0.2.0/Breeze-0.2.0-unsigned.ipa",
+      "size": 433235,
       "category": "utilities",
-      "versionDescription": "- feat(app): add delayed shutdown controls",
-      "changelog": "- feat(app): add delayed shutdown controls",
+      "versionDescription": "- feat(app): add siri and shortcuts support for air conditioners",
+      "changelog": "- feat(app): add siri and shortcuts support for air conditioners",
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "0.2.0",
+          "date": "2026-12-12",
+          "downloadURL": "https://github.com/john5du/breeze/releases/download/v0.2.0/Breeze-0.2.0-unsigned.ipa",
+          "size": 433235,
+          "minOSVersion": "17.0",
+          "localizedDescription": "- feat(app): add siri and shortcuts support for air conditioners"
+        },
         {
           "version": "0.1.2",
           "date": "2026-12-02",
