@@ -6,15 +6,23 @@
     {
       "name": "LiLite",
       "bundleIdentifier": "com.liuliuya.PiliNative",
-      "version": "1.0.71",
-      "versionDate": "2026-12-11T01:26:00Z",
-      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.71/LiLite-1.0.71-unsigned.ipa",
-      "size": 37794235,
+      "version": "1.0.73",
+      "versionDate": "2026-12-11T23:51:31Z",
+      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.73/LiLite-1.0.73-unsigned.ipa",
+      "size": 38424180,
       "category": "other",
       "versionDescription": "### 新功能",
       "changelog": "### 新功能",
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "1.0.73",
+          "date": "2026-12-11",
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.73/LiLite-1.0.73-unsigned.ipa",
+          "size": 38424180,
+          "minOSVersion": "17.0",
+          "localizedDescription": "### 新功能"
+        },
         {
           "version": "1.0.71",
           "date": "2026-12-11",
@@ -166,14 +174,6 @@
           "size": 28933293,
           "minOSVersion": "17.0",
           "localizedDescription": "**设置**"
-        },
-        {
-          "version": "1.0.45",
-          "date": "2026-11-28",
-          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.45/LiLite-1.0.45-unsigned.ipa",
-          "size": 29104183,
-          "minOSVersion": "17.0",
-          "localizedDescription": "- 修复 iPhone 在 100% 界面缩放下，「我的」「导航布局」「页面动画与回弹」等分组列表左右贴边的问题，恢复系统列表留白。\n- 首页视频卡片的「一镜到底」实验选项延续上一版设置，默认关闭。"
         }
       ],
       "developerName": "liuliuya2333",
