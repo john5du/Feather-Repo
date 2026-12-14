@@ -6,15 +6,23 @@
     {
       "name": "LiLite",
       "bundleIdentifier": "com.liuliuya.PiliNative",
-      "version": "1.0.74",
-      "versionDate": "2026-12-12T07:43:58Z",
-      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.74/LiLite-1.0.74-unsigned.ipa",
-      "size": 38807774,
+      "version": "1.0.76",
+      "versionDate": "2026-12-13T19:53:10Z",
+      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.76/LiLite-1.0.76-unsigned.ipa",
+      "size": 39294017,
       "category": "other",
       "versionDescription": "### 新功能",
       "changelog": "### 新功能",
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "1.0.76",
+          "date": "2026-12-13",
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.76/LiLite-1.0.76-unsigned.ipa",
+          "size": 39294017,
+          "minOSVersion": "17.0",
+          "localizedDescription": "### 新功能"
+        },
         {
           "version": "1.0.74",
           "date": "2026-12-12",
@@ -166,14 +174,6 @@
           "size": 28925740,
           "minOSVersion": "17.0",
           "localizedDescription": "**下拉刷新**"
-        },
-        {
-          "version": "1.0.47",
-          "date": "2026-11-28",
-          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.47/LiLite-1.0.47-unsigned.ipa",
-          "size": 28875149,
-          "minOSVersion": "17.0",
-          "localizedDescription": "**弹窗与动画**"
         }
       ],
       "developerName": "liuliuya2333",
