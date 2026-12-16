@@ -19,3 +19,4 @@
 | [LiLite](https://github.com/liuliuya2333/LiLite) | 轻盈顺滑的原生 iOS 哔哩哔哩客户端。 | https://github.com/liuliuya2333/LiLite |
 | [Location Spoofer](https://github.com/xweiba/location-spoofer) | iOS 虚拟定位研究与测试工具。 | https://github.com/xweiba/location-spoofer |
 | [PiliPlus](https://github.com/bggRGjQaUbCoE/PiliPlus) | 第三方哔哩哔哩客户端 | https://github.com/bggRGjQaUbCoE/PiliPlus |
+| [小浣熊阅读](https://github.com/Aminark/legado-ios) | 兼容阅读书源的开源 iOS / iPadOS 小说与电子书阅读器。 | https://github.com/Aminark/legado-ios |
