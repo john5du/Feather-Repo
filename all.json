@@ -142,15 +142,23 @@
     {
       "name": "Conduit",
       "bundleIdentifier": "app.cogwheel.conduit",
-      "version": "4.3.1",
-      "versionDate": "2026-11-11T07:55:42Z",
-      "downloadURL": "https://github.com/cogwheel0/conduit/releases/download/v4.3.1/conduit.ipa",
-      "size": 48367660,
+      "version": "4.3.5",
+      "versionDate": "2026-12-21T18:14:59Z",
+      "downloadURL": "https://github.com/cogwheel0/conduit/releases/download/v4.3.5/conduit.ipa",
+      "size": 59348952,
       "category": "utilities",
-      "versionDescription": "## Highlights\r\n\r\n- **LibreChat (Beta)** becomes Conduit's fourth backend: sign in, chat with its model specs, agents and models, and keep its history in the Chats tab.\r\n- **Hermes 0.23** works over the Desktop Gateway, a gateway's own Webapp listener and the API server, and gets Rooms, chat pinning and hiding, Context & Usage, error cards and background-work controls.\r\n- **Open WebUI 0.13.3** is supported, with its terminals' coding agents offered as models and a full-screen **Computer** viewer",
-      "changelog": "## Highlights\r\n\r\n- **LibreChat (Beta)** becomes Conduit's fourth backend: sign in, chat with its model specs, agents and models, and keep its history in the Chats tab.\r\n- **Hermes 0.23** works over the Desktop Gateway, a gateway's own Webapp listener and the API server, and gets Rooms, chat pinning and hiding, Context & Usage, error cards and background-work controls.\r\n- **Open WebUI 0.13.3** is supported, with its terminals' coding agents offered as models and a full-screen **Computer** viewer",
+      "versionDescription": "## Highlights\r\n\r\n- **Inbuilt Tailscale.** Conduit can run its own Tailscale node, so servers on your tailnet are reachable without the Tailscale app and without taking the phone's one VPN slot. It's off until you turn it on in Settings › Tailscale.\r\n- **Open WebUI 0.14.1, 0.14.2 and 0.14.3** are supported. On 0.14.2 and later, a password or LDAP sign-in no longer ends after 15 minutes, and single sign-on, trusted-header and sign-in-proxy sign-ins work again through the server's own sign-in page.",
+      "changelog": "## Highlights\r\n\r\n- **Inbuilt Tailscale.** Conduit can run its own Tailscale node, so servers on your tailnet are reachable without the Tailscale app and without taking the phone's one VPN slot. It's off until you turn it on in Settings › Tailscale.\r\n- **Open WebUI 0.14.1, 0.14.2 and 0.14.3** are supported. On 0.14.2 and later, a password or LDAP sign-in no longer ends after 15 minutes, and single sign-on, trusted-header and sign-in-proxy sign-ins work again through the server's own sign-in page.",
       "minOSVersion": "16.0",
       "versions": [
+        {
+          "version": "4.3.5",
+          "date": "2026-12-21",
+          "downloadURL": "https://github.com/cogwheel0/conduit/releases/download/v4.3.5/conduit.ipa",
+          "size": 59348952,
+          "minOSVersion": "16.0",
+          "localizedDescription": "## Highlights\r\n\r\n- **Inbuilt Tailscale.** Conduit can run its own Tailscale node, so servers on your tailnet are reachable without the Tailscale app and without taking the phone's one VPN slot. It's off until you turn it on in Settings › Tailscale.\r\n- **Open WebUI 0.14.1, 0.14.2 and 0.14.3** are supported. On 0.14.2 and later, a password or LDAP sign-in no longer ends after 15 minutes, and single sign-on, trusted-header and sign-in-proxy sign-ins work again through the server's own sign-in page."
+        },
         {
           "version": "4.3.1",
           "date": "2026-11-11",
@@ -302,14 +310,6 @@
           "size": 33017431,
           "minOSVersion": "16.0",
           "localizedDescription": "## What's Changed\n* Bump max supported Open WebUI version to 0.10.2 by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/547"
-        },
-        {
-          "version": "3.4.1",
-          "date": "2026-06-30",
-          "downloadURL": "https://github.com/cogwheel0/conduit/releases/download/v3.4.1/conduit.ipa",
-          "size": 33017803,
-          "minOSVersion": "16.0",
-          "localizedDescription": "## What's Changed\r\n\r\n- Added compatibility for Open WebUI 0.10, including updated chat streaming, structured output, knowledge upload, tool-call, settings, and conversation parsing behavior.\r\n- Added a clear compatibility gate for unsupported newer Open WebUI servers, so Conduit now blocks known-incompatible server versions with guidance instead of failing unpredictably.\r\n- Fixed assistant response rendering that could rapidly flash between streamed content and the loading skeleton during genera"
         }
       ],
       "developerName": "cogwheel0",
