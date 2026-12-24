@@ -6,15 +6,23 @@
     {
       "name": "小浣熊阅读",
       "bundleIdentifier": "com.epiboly.legado",
-      "version": "0.1.26",
-      "versionDate": "2026-12-18T03:51:55Z",
-      "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.26/legado-ios-v0.1.26-build41-unsigned.ipa",
-      "size": 32155485,
+      "version": "0.1.27",
+      "versionDate": "2026-12-24T04:54:57Z",
+      "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.27/legado-ios-v0.1.27-build42-unsigned.ipa",
+      "size": 32342148,
       "category": "utilities",
-      "versionDescription": "小浣熊阅读 0.1.26（构建 41），支持 iOS 和 iPadOS 15.0 及以上。",
-      "changelog": "小浣熊阅读 0.1.26（构建 41），支持 iOS 和 iPadOS 15.0 及以上。",
+      "versionDescription": "小浣熊阅读 0.1.27（构建 42），支持 iOS 和 iPadOS 15.0 及以上。",
+      "changelog": "小浣熊阅读 0.1.27（构建 42），支持 iOS 和 iPadOS 15.0 及以上。",
       "minOSVersion": "15.0",
       "versions": [
+        {
+          "version": "0.1.27",
+          "date": "2026-12-24",
+          "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.27/legado-ios-v0.1.27-build42-unsigned.ipa",
+          "size": 32342148,
+          "minOSVersion": "15.0",
+          "localizedDescription": "小浣熊阅读 0.1.27（构建 42），支持 iOS 和 iPadOS 15.0 及以上。"
+        },
         {
           "version": "0.1.26",
           "date": "2026-12-18",
