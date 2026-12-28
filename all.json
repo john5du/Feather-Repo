@@ -150,15 +150,23 @@
     {
       "name": "Conduit",
       "bundleIdentifier": "app.cogwheel.conduit",
-      "version": "4.3.5",
-      "versionDate": "2026-12-21T18:14:59Z",
-      "downloadURL": "https://github.com/cogwheel0/conduit/releases/download/v4.3.5/conduit.ipa",
-      "size": 59348952,
+      "version": "4.4.0",
+      "versionDate": "2026-12-28T05:10:37Z",
+      "downloadURL": "https://github.com/cogwheel0/conduit/releases/download/v4.4.0/conduit.ipa",
+      "size": 62341999,
       "category": "utilities",
-      "versionDescription": "## Highlights\r\n\r\n- **Inbuilt Tailscale.** Conduit can run its own Tailscale node, so servers on your tailnet are reachable without the Tailscale app and without taking the phone's one VPN slot. It's off until you turn it on in Settings › Tailscale.\r\n- **Open WebUI 0.14.1, 0.14.2 and 0.14.3** are supported. On 0.14.2 and later, a password or LDAP sign-in no longer ends after 15 minutes, and single sign-on, trusted-header and sign-in-proxy sign-ins work again through the server's own sign-in page.",
-      "changelog": "## Highlights\r\n\r\n- **Inbuilt Tailscale.** Conduit can run its own Tailscale node, so servers on your tailnet are reachable without the Tailscale app and without taking the phone's one VPN slot. It's off until you turn it on in Settings › Tailscale.\r\n- **Open WebUI 0.14.1, 0.14.2 and 0.14.3** are supported. On 0.14.2 and later, a password or LDAP sign-in no longer ends after 15 minutes, and single sign-on, trusted-header and sign-in-proxy sign-ins work again through the server's own sign-in page.",
+      "versionDescription": "## Highlights",
+      "changelog": "## Highlights",
       "minOSVersion": "16.0",
       "versions": [
+        {
+          "version": "4.4.0",
+          "date": "2026-12-28",
+          "downloadURL": "https://github.com/cogwheel0/conduit/releases/download/v4.4.0/conduit.ipa",
+          "size": 62341999,
+          "minOSVersion": "16.0",
+          "localizedDescription": "## Highlights"
+        },
         {
           "version": "4.3.5",
           "date": "2026-12-21",
@@ -310,14 +318,6 @@
           "size": 33016339,
           "minOSVersion": "16.0",
           "localizedDescription": "## What's Changed\n* fix: render slashes in assistant messages instead of &#47; (#549) by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/561\n* fix: request iOS microphone permission in voice preflight (#557) by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/562\n* Polish phase-aware chat streaming and markdown rendering by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/537\n* Warn instead of blocking newer Open WebUI servers by @cogwheel0 in https://github.com/cogwheel0/c"
-        },
-        {
-          "version": "3.4.2",
-          "date": "2026-07-01",
-          "downloadURL": "https://github.com/cogwheel0/conduit/releases/download/v3.4.2/conduit.ipa",
-          "size": 33017431,
-          "minOSVersion": "16.0",
-          "localizedDescription": "## What's Changed\n* Bump max supported Open WebUI version to 0.10.2 by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/547"
         }
       ],
       "developerName": "cogwheel0",
