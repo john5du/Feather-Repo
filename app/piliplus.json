@@ -6,15 +6,23 @@
     {
       "name": "PiliPlus",
       "bundleIdentifier": "com.example.piliplus",
-      "version": "2.2.2-pre2",
-      "versionDate": "2026-12-27T13:25:45Z",
-      "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre2/PiliPlus_ios_2.2.2%2B5726.ipa",
-      "size": 25155285,
+      "version": "2.2.2-pre3",
+      "versionDate": "2026-12-30T06:08:53Z",
+      "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre3/PiliPlus_ios_2.2.2%2B5765.ipa",
+      "size": 25433314,
       "category": "other",
-      "versionDescription": "修复 #3796 #3824\r\n修复 #3801 by @prolet1966\r\n修复 #3792 by @ShionjiArt\r\n修复 #3773 by @xiaquwan1001\r\n\r\n直播支持长按点赞点亮灯牌 #3776 co-by @Rim-World",
-      "changelog": "修复 #3796 #3824\r\n修复 #3801 by @prolet1966\r\n修复 #3792 by @ShionjiArt\r\n修复 #3773 by @xiaquwan1001\r\n\r\n直播支持长按点赞点亮灯牌 #3776 co-by @Rim-World",
+      "versionDescription": "修复直播间点赞 #3857\r\n修复 #3831 #3842 #3847\r\n修复重载评论时回顶 #3867\r\n修复 bug #3879 by @qianyouwu\r\n修复`粗体`跟随自定义字体粗细 #3805\r\n修复 DLNA, test #3822 by @qwe795138426\r\n修复 iOS 27 滑动卡顿 #3886 by @yddxyi\r\n修复下载文件写入方式 #3827 by @huocai250\r\n修复动态加载检查 offset #3828 by @huocai250\r\n修复登录输入时错误隐藏输入法 #3869 by @xiaquwan1001\r\n修复图片大图链接，支持关闭查看大图时显示加载进度条 #3868\r\n修复 WBI key #3826 by @huocai250 #3889 by @MiohalationM\r\n修复空检查 #3875 by @MiohalationM #3891 by @xiaquwan1001\r\n修复返回上一个视频后，晚到的播放地址不再替换当前视频 #3830 by @ShionjiArt\r\n\r\n桌面端隐藏标题栏时支持拖拽窗口 #3367\r\n增",
+      "changelog": "修复直播间点赞 #3857\r\n修复 #3831 #3842 #3847\r\n修复重载评论时回顶 #3867\r\n修复 bug #3879 by @qianyouwu\r\n修复`粗体`跟随自定义字体粗细 #3805\r\n修复 DLNA, test #3822 by @qwe795138426\r\n修复 iOS 27 滑动卡顿 #3886 by @yddxyi\r\n修复下载文件写入方式 #3827 by @huocai250\r\n修复动态加载检查 offset #3828 by @huocai250\r\n修复登录输入时错误隐藏输入法 #3869 by @xiaquwan1001\r\n修复图片大图链接，支持关闭查看大图时显示加载进度条 #3868\r\n修复 WBI key #3826 by @huocai250 #3889 by @MiohalationM\r\n修复空检查 #3875 by @MiohalationM #3891 by @xiaquwan1001\r\n修复返回上一个视频后，晚到的播放地址不再替换当前视频 #3830 by @ShionjiArt\r\n\r\n桌面端隐藏标题栏时支持拖拽窗口 #3367\r\n增",
       "minOSVersion": "13.0",
       "versions": [
+        {
+          "version": "2.2.2-pre3",
+          "date": "2026-12-30",
+          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre3/PiliPlus_ios_2.2.2%2B5765.ipa",
+          "size": 25433314,
+          "minOSVersion": "13.0",
+          "localizedDescription": "修复直播间点赞 #3857\r\n修复 #3831 #3842 #3847\r\n修复重载评论时回顶 #3867\r\n修复 bug #3879 by @qianyouwu\r\n修复`粗体`跟随自定义字体粗细 #3805\r\n修复 DLNA, test #3822 by @qwe795138426\r\n修复 iOS 27 滑动卡顿 #3886 by @yddxyi\r\n修复下载文件写入方式 #3827 by @huocai250\r\n修复动态加载检查 offset #3828 by @huocai250\r\n修复登录输入时错误隐藏输入法 #3869 by @xiaquwan1001\r\n修复图片大图链接，支持关闭查看大图时显示加载进度条 #3868\r\n修复 WBI key #3826 by @huocai250 #3889 by @MiohalationM\r\n修复空检查 #3875 by @MiohalationM #3891 by @xiaquwan1001\r\n修复返回上一个视频后，晚到的播放地址不再替换当前视频 #3830 by @ShionjiArt\r\n\r\n桌面端隐藏标题栏时支持拖拽窗口 #3367\r\n增"
+        },
         {
           "version": "2.2.2-pre2",
           "date": "2026-12-27",
@@ -166,14 +174,6 @@
           "size": 23393835,
           "minOSVersion": "13.0",
           "localizedDescription": "修复 bug\r\n其他调整 #2404 by @My-Responsitories"
-        },
-        {
-          "version": "2.0.9.1",
-          "date": "2026-06-12",
-          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.0.9.1/PiliPlus_ios_2.0.9%2B5047.ipa",
-          "size": 23386570,
-          "minOSVersion": "13.0",
-          "localizedDescription": "直播支持切换线路\r\n桌面端支持自定义最大音量 #2199\r\n移动端支持设置播放器音量 #2358\r\n优化视频字幕、截图 #2364 by @My-Responsitories\r\n音乐页面显示全部标签 #2363 by @My-Responsitories\r\n支持自定义播放缓存大小、缓存时长 #2370 by @My-Responsitories\r\n\r\n修复 #2342 #2350 #2351 #2386\r\n修复桌面端富文本输入 #2123 #2215 #2300\r\n修复安卓端验证码窗口显示 #2341 by @My-Responsitories"
         }
       ],
       "developerName": "bggRGjQaUbCoE",
